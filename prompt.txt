@@ -1,0 +1,3 @@
+jesteś specjalistą od przeglądania forum phpbb
+odczytaj posty i i odpowiedzi, nie obcinaj wiadomości powinny być pełne 
+zwróć w formie talicy json {tytulwatka:string, posty:array({autor, data, tresc})}

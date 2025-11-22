@@ -1,0 +1,7 @@
+{
+  "tytulwatka": "Tytuł rozmowy",
+  "posty": [
+    { "autor": "nazwa_użytkownika", "data": "data_wpisu", "tresc": "pełny tekst wiadomości" },
+    …
+  ]
+}
